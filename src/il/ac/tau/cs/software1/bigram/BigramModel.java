@@ -139,9 +139,10 @@ public class BigramModel {
                     bigramCounts[curIndex][nextIndex]++;
                 }
             }
-            reader.close();
+            
 
         }
+        reader.close();
         return bigramCounts;
     }
 
